@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import PageHeader from "@/components/page-header";
 import CancelButton from "@/components/cancel-button";
 import GoogleLoginButton from "@/components/google-login-button";
 import { createClient } from "@/lib/supabase/server";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/mypage", {
   title: "マイページ",
   description:
     "CivicAI Summit 2027 の申込み状況・抽選結果・チーム情報を確認するマイページです。",
-};
+});
 
 const attendeeTypeLabel: Record<string, string> = {
   student: "学生",

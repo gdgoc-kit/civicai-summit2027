@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import PageHeader from "@/components/page-header";
 import { faqs } from "@/lib/site-content";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/faq", {
   title: "よくある質問",
   description: "CivicAI Summit 2027 についてよくある質問にお答えします。",
-};
+});
 
 export default function FaqPage() {
   return (

@@ -3,6 +3,7 @@ import { Manrope, Noto_Sans_JP, Roboto_Mono } from "next/font/google";
 import SiteHeader from "@/components/site-header";
 import SiteFooter from "@/components/site-footer";
 import Toast from "@/components/toast";
+import { baseOpenGraph, siteUrl } from "@/lib/metadata";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -23,10 +24,9 @@ const robotoMono = Roboto_Mono({
   weight: ["400", "500"],
 });
 
-const siteUrl = "https://civicai-summit-2027.example.com";
-
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
+  alternates: { canonical: "/" },
   title: {
     default: "CivicAI Summit 2027 | GDGoC KIT",
     template: "%s | CivicAI Summit 2027",
@@ -37,10 +37,8 @@ export const metadata: Metadata = {
     title: "CivicAI Summit 2027",
     description:
       "AI・LLM技術で地域課題を突破する、産官学民オープンイノベーション。2027年9月18日(土)〜19日(日)、石川県金沢市で開催予定。GDGoC KIT 主催。",
-    url: siteUrl,
-    siteName: "CivicAI Summit 2027",
-    locale: "ja_JP",
-    type: "website",
+    url: "/",
+    ...baseOpenGraph,
   },
 };
 

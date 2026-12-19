@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import PageHeader from "@/components/page-header";
 import GateNoticeCard from "@/components/gate-notice-card";
@@ -13,11 +14,11 @@ import { getHackathonApplicationContext } from "@/lib/hackathon-gate";
 import { quotaOptions } from "@/lib/hackathon-application-schema";
 import { createClient } from "@/lib/supabase/server";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/register/hackathon", {
   title: "第二部（ハッカソン）申込み",
   description:
     "CivicAI Summit 2027 第二部（ハッカソン）は、学生優先枠・学生・社会人枠のいずれかからお申し込みいただけます。",
-};
+});
 
 const statusLabel: Record<string, string> = {
   before: "募集開始前",

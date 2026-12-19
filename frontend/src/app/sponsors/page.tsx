@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import PageHeader from "@/components/page-header";
 import {
@@ -12,11 +13,11 @@ import {
   sponsorPlanList,
 } from "@/lib/site-content";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/sponsors", {
   title: "協賛について",
   description:
     "CivicAI Summit 2027 では、資金協賛・物品協賛・CivicTechパートナー・個別協賛など、さまざまな形での協賛を募集しています。",
-};
+});
 
 export default function SponsorsPage() {
   return (
@@ -233,7 +234,19 @@ export default function SponsorsPage() {
           <h2 className="font-display text-2xl font-extrabold">
             お申し込み・お問い合わせ
           </h2>
-          <p className="mt-3 text-sm text-foreground-soft">
+          <dl className="mt-4 grid gap-2 text-sm sm:grid-cols-[auto_1fr] sm:gap-x-6">
+            <dt className="font-bold">協力の可否のご回答</dt>
+            <dd className="text-foreground-soft">
+              2027年3月末ごろまでを目安にお願いします（それ以降もご相談いただけます）。
+            </dd>
+            <dt className="font-bold">ロゴ・紹介文のご提出</dt>
+            <dd className="text-foreground-soft">2027年6月上旬までにお願いします。</dd>
+            <dt className="font-bold">開催後のご報告</dt>
+            <dd className="text-foreground-soft">
+              参加者数・アンケート結果・写真をまとめてご報告します。
+            </dd>
+          </dl>
+          <p className="mt-4 text-sm text-foreground-soft">
             お支払いは銀行振り込みを予定しています。請求書の発行元および振込先は、正式なお申し込み時にご案内します。請求・支払時期は、協賛内容の確定後に個別にご案内します。
           </p>
           <p className="mt-4 text-sm text-foreground-soft">

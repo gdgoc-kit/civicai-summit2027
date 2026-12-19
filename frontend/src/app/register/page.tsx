@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import PageHeader from "@/components/page-header";
 import RegistrationForm from "@/components/registration-form";
@@ -11,10 +12,10 @@ import PreRegisterButton from "@/components/pre-register-button";
 import { getReceptionStatus, type ReceptionStatus } from "@/lib/reception-window";
 import { createClient } from "@/lib/supabase/server";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/register", {
   title: "メインイベント登録",
   description: "CivicAI Summit 2027 のメインイベント登録フォームです。",
-};
+});
 
 export default async function RegisterPage() {
   const supabase = await createClient();

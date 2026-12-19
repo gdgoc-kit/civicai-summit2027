@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import PageHeader from "@/components/page-header";
 import { newsPosts } from "@/lib/site-content";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/news", {
   title: "お知らせ",
   description: "CivicAI Summit 2027 からのお知らせ・更新履歴です。",
-};
+});
 
 export default function NewsPage() {
   return (

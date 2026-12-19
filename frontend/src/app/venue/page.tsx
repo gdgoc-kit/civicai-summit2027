@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import PageHeader from "@/components/page-header";
 import { venue } from "@/lib/site-content";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/venue", {
   title: "会場",
   description:
     "CivicAI Summit 2027 は石川県地場産業振興センター（石川県金沢市）での開催を予定しています。会場・アクセス・地図はこちら。",
-};
+});
 
 export default function VenuePage() {
   const mapQuery = encodeURIComponent(`${venue.name} ${venue.address}`);

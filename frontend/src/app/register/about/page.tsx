@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import PageHeader from "@/components/page-header";
 import {
@@ -8,11 +9,11 @@ import {
 } from "@/lib/reception-window";
 import { createClient } from "@/lib/supabase/server";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/register/about", {
   title: "申込について",
   description:
     "CivicAI Summit 2027 の申込みの流れ（メインイベント登録と、第一部・第二部それぞれへの個別申込み）についてのご案内です。",
-};
+});
 
 const statusLabel: Record<ReceptionStatus, string> = {
   before: "募集開始前",

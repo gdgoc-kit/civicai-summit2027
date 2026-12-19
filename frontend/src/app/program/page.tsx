@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import PageHeader from "@/components/page-header";
 import { programSchedule } from "@/lib/site-content";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/program", {
   title: "プログラム構成",
   description:
     "CivicAI Summit 2027 は、1日目のセッションと2日目のハッカソンからなる2日間のプログラムです。",
-};
+});
 
 export default function ProgramPage() {
   return (

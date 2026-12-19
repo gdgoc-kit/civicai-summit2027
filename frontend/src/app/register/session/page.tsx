@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import PageHeader from "@/components/page-header";
 import SessionApplyButton from "@/components/session-apply-button";
 import PostSubmitNav from "@/components/post-submit-nav";
@@ -10,10 +11,10 @@ import ReceptionCountdown from "@/components/reception-countdown";
 import { getReceptionStatus, type ReceptionStatus } from "@/lib/reception-window";
 import { createClient } from "@/lib/supabase/server";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/register/session", {
   title: "第一部（セッション）申込み",
   description: "CivicAI Summit 2027 第一部（セッション）の参加申込みページです。",
-};
+});
 
 const details = [
   { label: "内容", value: "Google関係者・GDE・CivicTech実践者等によるセッション" },

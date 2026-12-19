@@ -11,6 +11,7 @@ export default function SiteFooter() {
           主催: GDGoC KIT（Google Developer Groups on Campus 
           Kanazawa Institute of Technology）
         </p>
+        <p>後援: 金沢市</p>
         <nav className="flex flex-wrap gap-4 font-mono text-[13px]">
           <Link href="/mypage" className="hover:text-g-blue">
             マイページ

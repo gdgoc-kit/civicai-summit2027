@@ -28,11 +28,14 @@ export default async function Home() {
       <section className="border-b border-rule bg-card">
         <div className="mx-auto max-w-5xl px-6 py-20 sm:py-28">
           <p className="font-mono text-xs font-medium uppercase tracking-widest text-g-blue">
-            2027.09.18（土）- 19（日） ・ 石川県地場産業振興センター（金沢市）
+            2027.09.18（土）- 19（日） ・ 石川県地場産業振興センター（金沢市）（予定）
           </p>
           <h1 className="mt-4 max-w-2xl font-display text-4xl font-extrabold leading-tight sm:text-5xl">
             CivicAI Summit 2027
           </h1>
+          <p className="mt-3 text-sm text-foreground-soft">
+            主催：GDGoC KIT ／ 後援：金沢市
+          </p>
           <p className="mt-6 max-w-xl text-base text-foreground-soft">
             AI・LLM技術で、地域課題を突破する。
             <br />

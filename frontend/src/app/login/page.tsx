@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import PageHeader from "@/components/page-header";
 import GoogleLoginButton from "@/components/google-login-button";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/login", {
   title: "ログイン",
   description: "CivicAI Summit 2027 マイページへのログインです。",
-};
+});
 
 export default async function LoginPage(props: PageProps<"/login">) {
   const searchParams = await props.searchParams;

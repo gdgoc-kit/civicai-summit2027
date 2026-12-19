@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import PageHeader from "@/components/page-header";
 import { tracks } from "@/lib/site-content";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/tracks", {
   title: "募集テーマ",
   description:
     "CivicAI Summit 2027 ハッカソンの4トラック（防災・安全／シビック・アクセシビリティ／ローカルカルチャー＆コミュニティエコノミー／グリーン＆スマートシティ）と大会レギュレーション。",
-};
+});
 
 export default function TracksPage() {
   return (

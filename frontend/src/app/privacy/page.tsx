@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import PageHeader from "@/components/page-header";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/privacy", {
   title: "個人情報の取扱方針",
   description:
     "CivicAI Summit 2027 における参加者の個人情報の取扱方針です。",
-};
+});
 
 interface PrivacySection {
   heading: string;

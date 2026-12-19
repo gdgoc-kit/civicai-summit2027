@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import PageHeader from "@/components/page-header";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/contact", {
   title: "お問い合わせ",
   description: "CivicAI Summit 2027 に関するお問い合わせ窓口です。",
-};
+});
 
 export default function ContactPage() {
   return (

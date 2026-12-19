@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/metadata";
 import PageHeader from "@/components/page-header";
 import { highlights } from "@/lib/site-content";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata("/about", {
   title: "サミットについて",
   description:
     "CivicAI Summit 2027 は、CivicTech × AI/LLMでまちの課題に挑むイベントです。主催GDGoC KITについてもご紹介します。",
-};
+});
 
 export default function AboutPage() {
   return (
@@ -20,8 +21,16 @@ export default function AboutPage() {
         </p>
         <p className="mt-4 text-foreground-soft">
           主催の GDGoC KIT は、Google
-          Developersのサポートを受けながら活動する、北陸で唯一のGDGoCチャプターです。2023年10月の発足以来、学内外で継続的にイベントを開催しており、直近では178名規模のセッションを運営した実績があります。
+          Developersのサポートを受けながら活動する、北陸で唯一のGDGoCチャプターです。2023年10月の発足以来、学内外で継続的にイベントを開催しており、2026年7月には Google のエンジニアを招いたセッションを開催し、178名が参加しました。
         </p>
+        <dl className="mt-6 grid gap-2 rounded-2xl border border-rule bg-card p-6 text-sm sm:grid-cols-[auto_1fr] sm:gap-x-6">
+          <dt className="font-bold">主催</dt>
+          <dd className="text-foreground-soft">
+            GDGoC KIT（Google Developer Groups on Campus KIT）
+          </dd>
+          <dt className="font-bold">後援</dt>
+          <dd className="text-foreground-soft">金沢市</dd>
+        </dl>
 
         <div className="mt-10 grid gap-6 sm:grid-cols-2">
           <div className="rounded-2xl border border-rule bg-card p-6">
